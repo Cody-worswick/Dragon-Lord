@@ -1,0 +1,2976 @@
+{
+ "Torso": {
+  "bones": 104,
+  "parts": 1,
+  "triangles": 4512,
+  "boundaryPairs": 0,
+  "poses": {
+   "tail": {
+    "seamGapM": 0,
+    "independentDriftM": 0,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0,
+    "independentDriftM": 0,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0,
+    "independentDriftM": 0,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0,
+    "independentDriftM": 0,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0,
+    "independentDriftM": 0,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0,
+    "independentDriftM": 0,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0,
+    "independentDriftM": 0,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "Cirrus": {
+  "bones": 104,
+  "parts": 8,
+  "triangles": 40832,
+  "boundaryPairs": 344,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.5828,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.7314,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.2792,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 7.152557373046875e-07,
+    "maxMovementM": 0.5918,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 7.152557373046875e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 7.152557373046875e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 7.152557373046875e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "Emberwing": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47608,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.538,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.1417,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.7501,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.5918,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.4683,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "000": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47608,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.538,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.1417,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.7501,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.5918,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.4683,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "001": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47608,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.538,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.3107,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.9127,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.462855929083633e-07,
+    "maxMovementM": 0.5918,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.462855929083633e-07,
+    "maxMovementM": 0.4683,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.462855929083633e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.462855929083633e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "010": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47748,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.5828,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.1417,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.7501,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.5918,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.4683,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "011": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47748,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.5828,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.3107,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.9127,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.462855929083633e-07,
+    "maxMovementM": 0.5918,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.462855929083633e-07,
+    "maxMovementM": 0.4683,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.462855929083633e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.462855929083633e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "100": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47608,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.538,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.1417,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.7501,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.5831,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.4662,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "101": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47608,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.538,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.3107,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.9127,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 4.805480091749757e-07,
+    "maxMovementM": 0.5831,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 4.805480091749757e-07,
+    "maxMovementM": 0.4662,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 4.805480091749757e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 4.805480091749757e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "110": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47748,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.5828,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.1417,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.7501,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.5831,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.4662,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "111": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47748,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.5828,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.3107,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.9127,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 4.805480091749757e-07,
+    "maxMovementM": 0.5831,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 4.805480091749757e-07,
+    "maxMovementM": 0.4662,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 4.805480091749757e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 4.805480091749757e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "wide-000": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48526,
+  "boundaryPairs": 491,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 1.8894,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4196,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.4619,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.5804,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.4655,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "wide-001": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48526,
+  "boundaryPairs": 491,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 1.8894,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4765,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.5578,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.5804,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.4655,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "wide-010": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48672,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 1.966,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4196,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.4619,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.5804,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.4655,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "wide-011": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48672,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 1.966,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4765,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.5578,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.5804,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.4655,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "wide-100": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48526,
+  "boundaryPairs": 491,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 1.8894,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 4.4196,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 3.4619,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.574,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.4639,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "wide-101": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48526,
+  "boundaryPairs": 491,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 1.8894,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 4.4765,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 3.5578,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.574,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.4639,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "wide-110": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48672,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 1.966,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 4.4196,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 3.4619,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.574,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.4639,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "wide-111": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48672,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 1.966,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 4.4765,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 3.5578,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.574,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.4639,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.066240299940009e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "limbs-000": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47608,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.538,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.1417,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.7501,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.5918,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.4683,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "limbs-001": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47608,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.538,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.1417,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.7501,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.5918,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.4683,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "limbs-010": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47608,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.538,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.1417,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.7501,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.5918,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.4683,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "limbs-011": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47608,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.538,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.1417,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.7501,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.5918,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.4683,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 5.840038639982171e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "limbs-100": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47608,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.538,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.1417,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.7501,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.5831,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.4662,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "limbs-101": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47608,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.538,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.1417,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.7501,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.7314279645418166e-07,
+    "maxMovementM": 0.5831,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.7314279645418166e-07,
+    "maxMovementM": 0.4662,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.7314279645418166e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.7314279645418166e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "limbs-110": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47608,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.538,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.1417,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.7501,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.5831,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.4662,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.457562461863554e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "limbs-111": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 47608,
+  "boundaryPairs": 416,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.538,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 2.1417,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.3328003749250113e-07,
+    "maxMovementM": 1.7501,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.7314279645418166e-07,
+    "maxMovementM": 0.5831,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.7314279645418166e-07,
+    "maxMovementM": 0.4662,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.7314279645418166e-07,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.7314279645418166e-07,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "glacier-000": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48526,
+  "boundaryPairs": 491,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 1.8894,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4196,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.4619,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.5804,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.4655,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "glacier-001": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48526,
+  "boundaryPairs": 491,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 1.8894,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4196,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.4619,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.5804,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.4655,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "glacier-010": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48526,
+  "boundaryPairs": 491,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 1.8894,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4196,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.4619,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.5804,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.4655,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "glacier-011": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48526,
+  "boundaryPairs": 491,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 1.8894,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4196,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.4619,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.5804,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.4655,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.0230487285229133e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "glacier-100": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48526,
+  "boundaryPairs": 491,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 1.8894,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 4.4196,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 3.4619,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.574,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.4639,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "glacier-101": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48526,
+  "boundaryPairs": 491,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 1.8894,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 4.4196,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 3.4619,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.574,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.4639,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "glacier-110": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48526,
+  "boundaryPairs": 491,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 1.8894,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 4.4196,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 3.4619,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.574,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.4639,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "glacier-111": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 48526,
+  "boundaryPairs": 491,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 1.8894,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 4.4196,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.6858739404357614e-07,
+    "maxMovementM": 3.4619,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.574,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.4639,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.367,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.430511474609375e-06,
+    "maxMovementM": 0.3664,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "review-000": {
+  "bones": 104,
+  "parts": 8,
+  "triangles": 42117,
+  "boundaryPairs": 432,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "review-001": {
+  "bones": 104,
+  "parts": 8,
+  "triangles": 42117,
+  "boundaryPairs": 432,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "review-010": {
+  "bones": 104,
+  "parts": 8,
+  "triangles": 42117,
+  "boundaryPairs": 432,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "review-011": {
+  "bones": 104,
+  "parts": 8,
+  "triangles": 42117,
+  "boundaryPairs": 432,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "review-100": {
+  "bones": 104,
+  "parts": 8,
+  "triangles": 42117,
+  "boundaryPairs": 432,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.6481,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0.5585,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "review-101": {
+  "bones": 104,
+  "parts": 8,
+  "triangles": 42117,
+  "boundaryPairs": 432,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.6481,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0.5585,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "review-110": {
+  "bones": 104,
+  "parts": 8,
+  "triangles": 42117,
+  "boundaryPairs": 432,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.6481,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0.5585,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "review-111": {
+  "bones": 104,
+  "parts": 8,
+  "triangles": 42117,
+  "boundaryPairs": 432,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.6481,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0.5585,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 0,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "reattach-000": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 53613,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "reattach-001": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 53613,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "reattach-010": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 53613,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "reattach-011": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 53613,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "reattach-100": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 53613,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.6481,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.5585,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "reattach-101": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 53613,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.6481,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.5585,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "reattach-110": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 53613,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.6481,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.5585,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "reattach-111": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 53613,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.682209014892578e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.6481,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.5585,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 9.830249847454215e-07,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "spade-fin-100": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 51603,
+  "boundaryPairs": 490,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 1.6231,
+    "wingLegContacts": 0,
+    "TorsoFinAnchors": 33,
+    "TailFinAnchors": 27,
+    "finTravelM": 1.23801
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "spade-fin-150": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 52414,
+  "boundaryPairs": 491,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 2.3319,
+    "wingLegContacts": 0,
+    "TorsoFinAnchors": 33,
+    "TailFinAnchors": 28,
+    "finTravelM": 1.94892
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "spade-fin-200": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 53306,
+  "boundaryPairs": 492,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.0431,
+    "wingLegContacts": 0,
+    "TorsoFinAnchors": 33,
+    "TailFinAnchors": 29,
+    "finTravelM": 2.70971
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "spade-fin-50": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 50791,
+  "boundaryPairs": 488,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0.9336,
+    "wingLegContacts": 0,
+    "TorsoFinAnchors": 33,
+    "TailFinAnchors": 25,
+    "finTravelM": 0.55326
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "whip-fin-100": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 51750,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 1.6514,
+    "wingLegContacts": 0,
+    "TorsoFinAnchors": 33,
+    "TailFinAnchors": 31,
+    "finTravelM": 1.62725
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "whip-fin-150": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 52722,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 2.4696,
+    "wingLegContacts": 0,
+    "TorsoFinAnchors": 33,
+    "TailFinAnchors": 31,
+    "finTravelM": 2.43334
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "whip-fin-200": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 53613,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.2878,
+    "wingLegContacts": 0,
+    "TorsoFinAnchors": 33,
+    "TailFinAnchors": 31,
+    "finTravelM": 3.23943
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ },
+ "whip-fin-50": {
+  "bones": 104,
+  "parts": 9,
+  "triangles": 50859,
+  "boundaryPairs": 494,
+  "poses": {
+   "tail": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 0.8332,
+    "wingLegContacts": 0,
+    "TorsoFinAnchors": 33,
+    "TailFinAnchors": 31,
+    "finTravelM": 0.82116
+   },
+   "wingIn": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 4.4993,
+    "wingLegContacts": 0
+   },
+   "wingOut": {
+    "seamGapM": 0.0,
+    "independentDriftM": 2.384185791015625e-07,
+    "maxMovementM": 3.7151,
+    "wingLegContacts": 0
+   },
+   "leg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.6534,
+    "wingLegContacts": 0
+   },
+   "foreleg": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.5598,
+    "wingLegContacts": 0
+   },
+   "knee": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4194,
+    "wingLegContacts": 0
+   },
+   "elbow": {
+    "seamGapM": 0.0,
+    "independentDriftM": 1.1680077279964342e-06,
+    "maxMovementM": 0.4538,
+    "wingLegContacts": 0
+   }
+  }
+ }
+}

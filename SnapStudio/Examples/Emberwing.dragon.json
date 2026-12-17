@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "palette": 0,
+  "name": "Emberwing",
+  "parts": {
+    "body": {
+      "on": true,
+      "style": 0,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    "neck": {
+      "on": true,
+      "style": 0,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    "head": {
+      "on": true,
+      "style": 0,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    "horns": {
+      "on": true,
+      "style": 0,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    "wings": {
+      "on": true,
+      "style": 0,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    "arms": {
+      "on": true,
+      "style": 0,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    "legs": {
+      "on": true,
+      "style": 0,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    "tail": {
+      "on": true,
+      "style": 0,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    "crest": {
+      "on": true,
+      "style": 0,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    }
+  }
+}

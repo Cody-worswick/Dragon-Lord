@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "palette": 1,
+  "name": "Cirrus",
+  "parts": {
+    "body": {
+      "on": true,
+      "style": 0,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    "neck": {
+      "on": true,
+      "style": 0,
+      "size": 100,
+      "x": 125,
+      "y": 100,
+      "z": 100
+    },
+    "head": {
+      "on": true,
+      "style": 1,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    "horns": {
+      "on": true,
+      "style": 1,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    "wings": {
+      "on": true,
+      "style": 0,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 152
+    },
+    "arms": {
+      "on": false,
+      "style": 0,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    "legs": {
+      "on": true,
+      "style": 0,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    "tail": {
+      "on": true,
+      "style": 1,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    },
+    "crest": {
+      "on": true,
+      "style": 0,
+      "size": 100,
+      "x": 100,
+      "y": 100,
+      "z": 100
+    }
+  }
+}

@@ -1,5 +1,17 @@
 # Dragon Lord
 
+## Anatomy Studio · fin test
+
+Download and extract this branch, then open [Dragon-Lord-Anatomy-Studio.html](SnapStudio/Dragon-Lord-Anatomy-Studio.html) locally in Chrome or Edge. In the editor, choose **Open** and load [Fin.dragon.json](SnapStudio/Examples/Fin.dragon.json).
+
+Resize the tail to check that the spikes keep their dimensions. Switch **Spines** between **Fin** and **Ridge** to change the full crest from neck through tail. See the [studio guide](SnapStudio/README.md) for controls and test coverage.
+
+![Fin comparison](SnapStudio/Fin-comparison.png)
+
+This checkpoint includes the editor, sources, examples and the Unreal import project. The older native assets referenced in the studio guide are excluded. This revision has not been verified in Unreal.
+
+## Ember Cave
+
 A playable dragon breeding study inside Ember Cave.
 
 [Download the Unreal 5.9 project](https://github.com/Cody-worswick/Dragon-Lord/releases/download/v0.3.0/Dragon-Lord-Unreal-5.9.zip) | [Browse all checkpoints](https://github.com/Cody-worswick/Dragon-Lord/releases/tag/v0.3.0)
